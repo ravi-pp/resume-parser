@@ -1,0 +1,32 @@
+JOHN DOE
+john.doe@example.com | (555) 123-4567 | New York, NY
+LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced Software Engineer with 5 years of expertise in full-stack development and cloud architecture. Passionate about building scalable applications and mentoring junior developers.
+
+WORK EXPERIENCE
+Senior Software Engineer | TechCorp Inc. | Jan 2021 - Present
+- Led team of 4 engineers to redesign legacy system, improving performance by 40%
+- Implemented microservices architecture using Node.js and Docker
+- Reduced deployment time from 2 hours to 15 minutes through CI/CD automation
+
+Software Engineer | WebSolutions LLC | Jun 2018 - Dec 2020
+- Developed full-stack web applications using React, Python, and PostgreSQL
+- Improved API response time by 60% through database optimization
+- Mentored 2 junior developers on best practices and code reviews
+
+EDUCATION
+Bachelor of Science in Computer Science | State University | May 2018
+GPA: 3.8/4.0
+Relevant Coursework: Data Structures, Algorithms, Database Systems, Software Engineering
+
+SKILLS
+Technical: Python, JavaScript, Node.js, React, PostgreSQL, MongoDB, Docker, Kubernetes
+Tools: Git, JIRA, AWS, Jenkins
+Soft Skills: Leadership, Communication, Problem-solving, Teamwork
+Languages: English (Native), Spanish (Fluent)
+
+CERTIFICATIONS
+AWS Certified Solutions Architect - Professional | 2022
+Kubernetes Administrator (CKA) | 2021
